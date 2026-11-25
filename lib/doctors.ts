@@ -16,11 +16,28 @@
    - langs    languages spoken
    - modes    any of: "In-clinic", "Online", "Phone"
    - bio      short paragraph for the profile pop-up
-   - photo    optional, e.g. "assets/team/anjali-menon.jpg" (square works best).
-              Without a photo, the card shows the person's initials.
+   - photo    optional, e.g. "/assets/team/anjali-menon.jpg" (put the file in
+              public/assets/team; square works best). Without a photo, the
+              card shows the person's initials.
    ========================================================================= */
 
-window.SBL_DOCTORS = [
+import type { DomainKey } from './domains';
+
+export type Doctor = {
+  id: string;
+  name: string;
+  role: string;
+  qual: string;
+  exp: number;
+  domains: [DomainKey, ...DomainKey[]];
+  focus: string[];
+  langs: string[];
+  modes: Array<'In-clinic' | 'Online' | 'Phone'>;
+  bio: string;
+  photo?: string;
+};
+
+export const DOCTORS: Doctor[] = [
   {
     id: 'anjali-menon',
     name: 'Dr. Anjali Menon',
