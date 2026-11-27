@@ -67,7 +67,7 @@ export const DOCTORS: Doctor[] = [
     id: 'manju',
     name: 'Manju',
     role: 'Clinical Psychologist',
-    qual: 'Licensed Clinical Psychologist',
+    qual: 'Licensed Clinical Psychologist · PhD Scholar',
     exp: 14,
     domains: ['mental', 'child', 'parenting', 'corporate', 'academy'],
     focus: ['Child & adolescent mental health', 'Anxiety', 'Parenting & family wellbeing', 'Couple & relationship therapy', 'Stress management & mindfulness', 'Theatre-based & experiential therapy'],
