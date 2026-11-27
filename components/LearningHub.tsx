@@ -12,7 +12,7 @@ export function LearningHub() {
       <div className="container">
         <Reveal className="hub__card">
           <div className="hub__copy">
-            <p className="hub__badge"><b>NEW</b> Sema Better Life · Learning Support Hub</p>
+            <p className="hub__badge"><b>NEW</b> Sama Better Life · Learning Support Hub</p>
             <h2>Every child learns <em>differently.</em></h2>
             <p className="hub__tagline">Supporting little minds for a better future.</p>
             <p className="hub__lead">

@@ -14,16 +14,16 @@ export function About() {
       <div className="container">
         <div className="about__grid">
           <Reveal className="about__intro">
-            <p className="eyebrow">About Sema Better Life</p>
+            <p className="eyebrow">About Sama Better Life</p>
             <h2>One caring place for the <em>whole of you</em></h2>
             <p className="about__statement">
               A comprehensive platform for mental health, counselling, child development, learning support, corporate wellness,
               parenting, education and personal development.
             </p>
-            <div className="sema-card">
-              <span className="sema-card__word">sema</span>
+            <div className="sama-card">
+              <span className="sama-card__word">sama</span>
               <p>
-                At <strong>Sema</strong>, every person, family and team gets time, real attention and a plan that fits them,
+                At <strong>Sama</strong>, every person, family and team gets time, real attention and a plan that fits them,
                 because a better life starts with feeling heard.
               </p>
             </div>

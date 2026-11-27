@@ -4,7 +4,7 @@
 import { DOMAINS, type DomainKey } from './domains';
 
 export const CLINIC = {
-  name: 'Sema Better Life',
+  name: 'Sama Better Life',
   whatsapp: '919746639774', // country code + number, digits only
   phoneDisplay: '+91 97466 39774',
   phoneHref: 'tel:+919746639774',

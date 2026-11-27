@@ -25,7 +25,7 @@ export function Intro() {
     <div className="intro" aria-hidden="true">
       <div className="intro__inner">
         <LogoMark className="intro__mark" />
-        <p className="intro__word">Sema<small>Better Life</small></p>
+        <p className="intro__word">Sama<small>Better Life</small></p>
       </div>
     </div>
   );

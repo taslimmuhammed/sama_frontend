@@ -28,7 +28,7 @@ export function Hero() {
             </em>
           </h1>
           <p className="hero__lead" data-hero="" style={{ '--d': '.55s' }}>
-            Sema Better Life is one caring place for mental health, counselling, child development, parenting, education and
+            Sama Better Life is one caring place for mental health, counselling, child development, parenting, education and
             personal growth, with professionals who listen first.
           </p>
           <div className="hero__cta" data-hero="" style={{ '--d': '.7s' }}>

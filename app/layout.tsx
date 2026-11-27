@@ -39,13 +39,13 @@ const bootScript = `(function () {
 })();`;
 
 export const metadata: Metadata = {
-  title: 'Sema Better Life | Psychology, Counselling & Learning Support',
+  title: 'Sama Better Life | Psychology, Counselling & Learning Support',
   description:
-    'Sema Better Life is a psychology and counselling clinic for mental health, child development and learning support, parenting and educational programmes, corporate wellness and the Better Life Academy. Book online or on WhatsApp.',
+    'Sama Better Life is a psychology and counselling clinic for mental health, child development and learning support, parenting and educational programmes, corporate wellness and the Better Life Academy. Book online or on WhatsApp.',
   icons: { icon: { url: '/assets/favicon.svg', type: 'image/svg+xml' } },
   openGraph: {
     type: 'website',
-    title: 'Sema Better Life | Healing begins when you feel heard',
+    title: 'Sama Better Life | Healing begins when you feel heard',
     description:
       'Mental health, counselling, child development, learning support, parenting, corporate wellness and the Better Life Academy, all in one caring place.',
   },

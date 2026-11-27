@@ -100,10 +100,10 @@ export function Header() {
 
       <header className={scrolled ? 'site-header is-scrolled' : 'site-header'} id="header">
         <div className="container nav">
-          <a className="brand" href="#top" aria-label="Sema Better Life, back to top">
+          <a className="brand" href="#top" aria-label="Sama Better Life, back to top">
             <LogoMark className="brand__mark" />
             <span className="brand__text">
-              <span className="brand__name">Sema</span>
+              <span className="brand__name">Sama</span>
               <span className="brand__sub">Better Life</span>
             </span>
           </a>

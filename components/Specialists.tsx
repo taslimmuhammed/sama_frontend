@@ -36,11 +36,26 @@ function Avatar({ doctor }: { doctor: Doctor }) {
   );
 }
 
+/** Experience, languages and session types: only the ones we know, one column each. */
+function ProfileFacts({ doctor: d }: { doctor: Doctor }) {
+  const facts: Array<[string, string]> = [];
+  if (d.exp != null) facts.push(['Experience', `${d.exp}+ years`]);
+  if (d.langs?.length) facts.push(['Languages', d.langs.join(', ')]);
+  facts.push(['Sessions', d.modes.join(', ')]);
+  return (
+    <div className="modal__facts" style={{ gridTemplateColumns: `repeat(${facts.length}, 1fr)` }}>
+      {facts.map(([label, value]) => (
+        <div className="fact" key={label}><small>{label}</small><strong>{value}</strong></div>
+      ))}
+    </div>
+  );
+}
+
 function matches(d: Doctor, filter: Filter, q: string) {
   if (filter !== 'all' && !d.domains.includes(filter)) return false;
   const query = q.trim().toLowerCase();
   if (!query) return true;
-  const hay = [d.name, d.role, d.qual, ...d.focus, ...d.langs, ...d.domains.map((k) => DOMAINS[k].label)].join(' ').toLowerCase();
+  const hay = [d.name, d.role, d.qual ?? '', ...d.focus, ...(d.langs ?? []), ...d.domains.map((k) => DOMAINS[k].label)].join(' ').toLowerCase();
   return query.split(/\s+/).every((word) => hay.includes(word));
 }
 
@@ -118,7 +133,7 @@ export function Specialists() {
         <Reveal className="section-head">
           <p className="eyebrow">Our specialists</p>
           <h2>Meet the people who <em>listen</em></h2>
-          <p>Psychologists, counsellors, special educators and trainers, each chosen for their expertise and their warmth.</p>
+          <p>Psychologists, special educators and physicians, each chosen for their expertise and their warmth.</p>
         </Reveal>
         <Reveal className="team__toolbar">
           <label className="search">
@@ -127,7 +142,7 @@ export function Specialists() {
             <input
               type="search"
               id="docSearch"
-              placeholder="Search by name, concern or language"
+              placeholder="Search by name, role or concern"
               autoComplete="off"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
@@ -164,16 +179,18 @@ export function Specialists() {
             >
               <div className="doc-card__top">
                 <Avatar doctor={doc} />
-                <span className="exp-badge">{doc.exp}+ yrs</span>
+                {doc.exp != null && <span className="exp-badge">{doc.exp}+ yrs</span>}
               </div>
               <h3>{doc.name}</h3>
               <p className="doc-card__role">{doc.role}</p>
-              <p className="doc-card__qual">{doc.qual}</p>
-              <ul className="tags" aria-label="Focus areas">
-                {doc.focus.slice(0, 3).map((f) => <li key={f}>{f}</li>)}
-              </ul>
+              {doc.qual && <p className="doc-card__qual">{doc.qual}</p>}
+              {doc.focus.length > 0 && (
+                <ul className="tags" aria-label="Focus areas">
+                  {doc.focus.slice(0, 3).map((f) => <li key={f}>{f}</li>)}
+                </ul>
+              )}
               <div className="doc-card__meta">
-                <span><Icon name="globe" />{doc.langs.join(', ')}</span>
+                {doc.langs?.length ? <span><Icon name="globe" />{doc.langs.join(', ')}</span> : null}
                 <span><Icon name="video" />{doc.modes.join(' · ')}</span>
               </div>
               <div className="doc-card__actions">
@@ -244,18 +261,18 @@ export function Specialists() {
                 <div>
                   <h3 id="docModalName">{d.name}</h3>
                   <p className="modal__role">{d.role}</p>
-                  <p className="modal__qual">{d.qual}</p>
+                  {d.qual && <p className="modal__qual">{d.qual}</p>}
                 </div>
               </div>
               <div className="modal__content">
-                <p>{d.bio}</p>
-                <div className="modal__facts">
-                  <div className="fact"><small>Experience</small><strong>{d.exp}+ years</strong></div>
-                  <div className="fact"><small>Languages</small><strong>{d.langs.join(', ')}</strong></div>
-                  <div className="fact"><small>Sessions</small><strong>{d.modes.join(', ')}</strong></div>
-                </div>
-                <p className="modal__label">Areas of focus</p>
-                <ul className="tags">{d.focus.map((f) => <li key={f}>{f}</li>)}</ul>
+                {d.bio && <p>{d.bio}</p>}
+                <ProfileFacts doctor={d} />
+                {d.focus.length > 0 && (
+                  <>
+                    <p className="modal__label">Areas of focus</p>
+                    <ul className="tags">{d.focus.map((f) => <li key={f}>{f}</li>)}</ul>
+                  </>
+                )}
                 <p className="modal__label">Service domains</p>
                 <ul className="tags">{d.domains.map((k) => <li key={k}>{DOMAINS[k].label}</li>)}</ul>
                 <div className="modal__actions">

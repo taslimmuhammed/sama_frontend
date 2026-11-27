@@ -443,7 +443,7 @@ export function Booking() {
             <label className="switch">
               <input type="checkbox" name="firstVisit" checked={f.firstVisit} onChange={(e) => set('firstVisit', e.target.checked)} />
               <span className="switch__track" aria-hidden="true" />
-              <span>This is my first visit to Sema Better Life</span>
+              <span>This is my first visit to Sama Better Life</span>
             </label>
             <div className="field">
               <label className="field__label" htmlFor="bkNote">Anything you&apos;d like us to know? <small>(optional)</small></label>

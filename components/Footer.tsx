@@ -17,9 +17,9 @@ export function Footer() {
         </div>
         <div className="footer__grid">
           <div className="footer__brand">
-            <a className="brand brand--light" href="#top" aria-label="Sema Better Life, back to top">
+            <a className="brand brand--light" href="#top" aria-label="Sama Better Life, back to top">
               <LogoMark className="brand__mark" />
-              <span className="brand__text"><span className="brand__name">Sema</span><span className="brand__sub">Better Life</span></span>
+              <span className="brand__text"><span className="brand__name">Sama</span><span className="brand__sub">Better Life</span></span>
             </a>
             <p>
               Mental health, counselling, child development, learning support, corporate wellness, parenting, education and
@@ -56,7 +56,7 @@ export function Footer() {
           </div>
         </div>
         <div className="footer__bottom">
-          <p>© <CurrentYear fallback={new Date().getFullYear()} /> Sema Better Life. All rights reserved.</p>
+          <p>© <CurrentYear fallback={new Date().getFullYear()} /> Sama Better Life. All rights reserved.</p>
           <p>In an emergency call <a href="tel:112">112</a> · Tele-MANAS <a href="tel:14416">14416</a> (free, 24×7)</p>
         </div>
       </div>

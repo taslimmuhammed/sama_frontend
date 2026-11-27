@@ -15,7 +15,7 @@ export function Icon({ name, className }: { name: IconName; className?: string }
   );
 }
 
-/** The Sema leaf-and-head logo mark. */
+/** The Sama leaf-and-head logo mark. */
 export function LogoMark({ className }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 64 64" aria-hidden="true">

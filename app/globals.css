@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Sema Better Life — stylesheet
+   Sama Better Life — stylesheet
    Palette: evergreen teal (calm, trust) · warm cream (comfort) · coral (care)
    Type: Fraunces (display) + Plus Jakarta Sans (body)
    ========================================================================== */
@@ -825,7 +825,7 @@ button { font: inherit; }
   letter-spacing: -0.01em;
   color: var(--teal-800);
 }
-.sema-card {
+.sama-card {
   display: flex;
   align-items: center;
   gap: 1.5rem;
@@ -834,9 +834,9 @@ button { font: inherit; }
   border-radius: var(--r);
   background: var(--sand);
 }
-.sema-card__word { font-family: var(--font-hand); font-size: 4rem; font-weight: 700; line-height: 1; color: var(--coral-600); }
-.sema-card p { margin: 0; color: var(--ink-soft); font-size: 0.98rem; }
-.sema-card strong { color: var(--teal-900); }
+.sama-card__word { font-family: var(--font-hand); font-size: 4rem; font-weight: 700; line-height: 1; color: var(--coral-600); }
+.sama-card p { margin: 0; color: var(--ink-soft); font-size: 0.98rem; }
+.sama-card strong { color: var(--teal-900); }
 .pillars { display: grid; gap: 1rem; }
 .pillar {
   display: grid;
@@ -868,7 +868,7 @@ button { font: inherit; }
   .stats { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 480px) {
-  .sema-card { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+  .sama-card { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
 }
 
 /* ---------- Services (all five visible) ---------- */
