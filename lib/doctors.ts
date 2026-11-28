@@ -48,7 +48,7 @@ export const DOCTORS: Doctor[] = [
     domains: ['mental', 'parenting'],
     focus: ['Stress management', 'Emotional & behavioural challenges', 'Psychotherapy', 'Mindfulness & relaxation'],
     modes: ['In-clinic', 'Online'],
-    bio: 'Ruksana has 8 years of experience in the UAE and previously practised at IQRAA International Hospital and Research Centre, Calicut. She supports children, adolescents and adults with stress and emotional and behavioural challenges, using evidence-based psychotherapy, relaxation and mindfulness in a safe, supportive space.',
+    bio: 'Ruksana has 8 years of experience in the Clinical Psychology and previously practised at IQRAA International Hospital and Research Centre, Calicut. She supports children, adolescents and adults with stress and emotional and behavioural challenges, using evidence-based psychotherapy, relaxation and mindfulness in a safe, supportive space.',
     photo: '/assets/team/ruksana.jpg',
   },
   {
